@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="App.Repository/App.Repository.csproj" />
+  <Project Path="App.Services/App.Services.csproj" />
+  <Project Path="App.UI/App.UI.csproj" />
+</Solution>
